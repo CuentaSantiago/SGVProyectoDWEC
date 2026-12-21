@@ -1,0 +1,77 @@
+*,*::after, *::before´{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #F2F7F1;
+    
+}
+header{
+    display: flex;
+    flex-direction: row;
+    font-size: xx-large;
+    padding-left: 90px;
+}
+.Verde{
+    position: absolute;
+    right: 13%;
+    width: 150px;
+    height: 50px;
+    background-color: #34634F;
+    color: white;
+    font-size: large;
+    margin-top: 46px;
+}
+.Blanco{
+    position: absolute;
+    right: 4%;
+    width: 150px;
+    height: 50px;
+    color: #546969;
+    font-size: large;
+    margin-top: 46px;
+}
+.contenido{
+    background-color: #FCFDF8;
+    position: absolute;
+    left:6%;
+    width: 88%;
+    height: 81%;
+    border-radius: 33px;
+    color:#2B4440;
+    >*{
+        margin-left: 77px;
+    }
+}
+.Acceso_rapido{
+    width: 1500px;
+}
+.display{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+}
+.celda{
+    background-color: #ECF3EB;
+    height: 100px;
+    width: 100px;
+    border: 3px #D1D8D1 solid;
+    border-radius: 13px;
+    &>p{
+        font-size: large;
+    }
+}
+.Inventario_principal{
+    width: 1400px;
+}
+.display2{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:30px;
+}
+dialog>div{
+    display: flex;
+    flex-wrap: wrap;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+    <!--
+    Autor: Santiago González Vicente
+    Fecha Modificacion: 2026-09-24
+    Descripcion: Indice DAW2
+    -->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--       <link rel="shortcut icon" type="image/jpg" href="webroot/favicon/favicon.ico">--> 
+        <link rel="stylesheet" type="text/css" href="webroot/css/estilos.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <title>Inventario Minecraft-Santiago González Vicente</title>
+    </head>
+    <body>
+        <header>
+            <h1>Inventario de Minecraft</h1>
+            <button class="Verde" id="añadir"><b>Añadir al Inventario</b></button>
+            <button class="Blanco" id="eliminar"><b>Eliminar Unidades</b></button>
+        </header>
+        <script type="module" src="js/main.js" defer></script>
+        <div class="contenido">
+            <h3>Barra de acceso rápido</h3><br>
+            <div class="Acceso_rapido display">
+            </div>
+            <h3>Inventario principal</h3><br>
+            <div class="Inventario_principal display2">
+            </div>
+            <h3>Selecciona una casilla ocupada para eliminar unidades.</h3>
+            <h3><a href="../../indexProyectoDWEC.php">Volver</a></h3>
+        </div>
+        <dialog class="añadir" aria-labelledby="dialog-title">
+            <h3></h3>
+            <form>
+                <label for="Nombre" style="display: none;">Nombre del objeto</label>
+                <input name="Nombre" id="Nombre" type="text" style="display: none;"/>
+                <p style="color: green;" style="display: none;"></p>
+                <label for="Descripcion" style="display: none;">Descripción</label><br>
+                <input name="Descripcion" id="Descripcion" type="text" style="display: none;"/>
+                <label for="MaxStack" style="display: none;">Máximo por stack</label><br>
+                <input name="MaxStack" id="MaxStack" type="number" style="display: none;"/>
+                <label for="Cantidad" style="display: none;">Cantidad que añadir</label><br>
+                <input name="Cantidad" id="Cantidad" type="number" style="display: none;"/>
+                <div>
+                    <button Name="Cancelar" id="Cancelar">Cancelar</button>
+                    <button Name="Aceptar" id="Aceptar">Aceptar</button>
+                </div>
+            </form>
+        </dialog>
+        <dialog class="eliminar" aria-labelledby="dialog-title">
+            <h3></h3>
+            <form>
+                <p style="color: green;" style="display: none;"></p>
+                <label for="Cantidad" style="display: none;">Cantidad a eliminar</label><br>
+                <input name="Cantidad" id="Cantidad" type="number" style="display: none;"/>
+                <div>
+                    <button Name="Cancelar" id="Cancelar">Cancelar</button>
+                    <button Name="Aceptar" id="Aceptar">Aceptar</button>
+                </div>
+            </form>
+        </dialog>
+    </body>
+</html>
